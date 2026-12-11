@@ -1,4 +1,4 @@
-# hbb-database-search-annotation
+# Hbb-database-search-annotation
 Database search and annotation of the human HBB nucleotide sequence using NCBI BLASTn.
 
 # HBB Database Search and Annotation Using BLASTn
